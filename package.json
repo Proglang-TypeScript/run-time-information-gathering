@@ -6,7 +6,7 @@
     "get-stdin": "10.0.0",
     "kafkajs": "2.2.4",
     "nanoid": "6.0.1",
-    "node-html-parser": "9.0.4",
+    "node-html-parser": "9.0.21",
     "argparse": "3.0.2",
     "acorn-legacy": "npm:acorn@7.4.1",
     "esotope": "1.4.5",
